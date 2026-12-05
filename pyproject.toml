@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=75"]
+requires = ["setuptools>=84.2.1"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -12,18 +12,18 @@ requires-python = ">=3.12"
 # Abstract dependencies. Exact, reproducible pins live in requirements*.txt.
 dependencies = [
   "fastapi>=0.115",
-  "uvicorn[standard]>=0.30",
+  "uvicorn[standard]>=0.55.0",
   "pydantic>=2.7",
   "pydantic-settings>=2.3",
   "prometheus-client>=0.20",
   "scikit-learn>=1.6",
   "joblib>=1.4",
   "numpy>=2.0",
-  "pyyaml>=6.0",
+  "pyyaml>=6.0.4",
 ]
 
 [project.optional-dependencies]
-train = ["pandas>=2.2", "pyarrow>=16", "dvc>=3.50", "mlflow>=3.0"]
+train = ["pandas>=3.1.2", "pyarrow>=16", "dvc>=3.50", "mlflow>=3.0"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
