@@ -16,7 +16,7 @@ services:
   # ---- Experiment tracking + model registry ------------------------------------
   mlflow:
     <<: *hardening
-    image: ghcr.io/mlflow/mlflow:v3.18.0
+    image: ghcr.io/mlflow/mlflow:v3.19.0
     command: >
       mlflow server --host 0.0.0.0 --port 5000
       --backend-store-uri sqlite:////mlflow/mlflow.db
