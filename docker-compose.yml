@@ -106,7 +106,7 @@ services:
 
   # ---- Load generator (opt-in) -------------------------------------------------
   locust:
-    image: locustio/locust:2.47.0
+    image: locustio/locust:2.48.0
     profiles: ["loadtest"]
     command: -f /mnt/locust/locustfile.py --host http://api:8000
     ports: ["8089:8089"]
